@@ -1,0 +1,7 @@
+# Block large Kaggle datasets from uploading
+*.csv
+*.xlsx
+
+# Block local notebook checkpoints and Python caches
+.ipynb_checkpoints/
+__pycache__/
